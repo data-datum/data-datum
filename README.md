@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-I'm **Roxana Noelia Villafañe**, a Data Scientist with a strong interest in:
+I'm **Roxana Noelia Villafañe**, a Data Scientist & ML Engineer with a strong interest in:
 
 - 🤖 **ML / AI Engineering**
 - 📊 **Causal Inference**
